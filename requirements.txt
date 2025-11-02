@@ -1,0 +1,3 @@
+# This package is only required for the BIOS_info_extractor.ipynb
+# and will only be installed on Windows systems.
+pywin32; sys_platform == 'win32'
